@@ -16,3 +16,5 @@ What was NOT checked: whether it is fun, how hard it is for a person, whether a 
 Open index.html in a browser. No build step, no dependencies.
 
 License: MIT.
+
+Play in the browser: https://maficonstruct.itch.io/orbit or https://maficonstruct.github.io/orbit/
