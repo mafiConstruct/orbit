@@ -1,7 +1,7 @@
 (()=>{
 const {OP,makeLayout,ringR}=window.O2;const C=OP.C;
 const c=document.getElementById('c'),g=c.getContext('2d');
-let x,y,vx,vy,hold=false,trail=[],got=[],lay,round,clock,over,msg,best=+(localStorage.getItem('orbitBest')||0),muted=false,flash=0,intro=true,cleared=0;
+let x,y,vx,vy,hold=false,trail=[],got=[],lay,round,clock,over,msg,best=(()=>{try{return+(localStorage.getItem('orbitBest')||0)}catch(e){return 0}})(),muted=false,flash=0,intro=true,cleared=0;
 let ac=null,rt=0,script=null,last=performance.now();
 const DR=[[93,74],[180,113],[261,122]],DPLAN=[[0.2,1.0],[2.2,3.0]];let dmT=0,dmPause=0;
 function resetDemo(){x=OP.X0;y=OP.Y0;vx=OP.VX0;vy=OP.VY0;trail=[];got=[false,false,false];hold=false;dmT=0;dmPause=0;lay={rings:DR,rr:9}}
